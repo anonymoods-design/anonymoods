@@ -3,28 +3,28 @@
 
 @import "jekyll-theme-modernist";
 
-----------
-$bg:          #fff5f8;   // page background
-$sidebar:     #ff6fa5;   // header / sidebar
-$sidebar-dark:#e04a85;
-$accent:      #e91e78;   // links, buttons
-$accent-hover:#b0125a;
-$text:        #4a2a38;   // body text
-$heading:     #c2185b;
-$soft:        #ffe0ec;   // code blocks, table stripes
-$border:      #f8bbd0;
- 
+/* Pink palette */
+$bg: #fff5f8;
+$sidebar: #ff6fa5;
+$sidebar-dark: #e04a85;
+$accent: #e91e78;
+$accent-hover: #b0125a;
+$text: #4a2a38;
+$heading: #c2185b;
+$soft: #ffe0ec;
+$border: #f8bbd0;
+
 // ---------- Layout ----------
 body {
   background: $bg;
   color: $text;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
- 
+
 .wrapper {
   background: transparent;
 }
- 
+
 // ---------- Sidebar / header ----------
 header {
   background: linear-gradient(160deg, $sidebar, $sidebar-dark);
@@ -32,57 +32,57 @@ header {
   border-radius: 0 0 18px 18px;
   padding: 24px 20px;
   box-shadow: 0 6px 18px rgba($sidebar-dark, 0.35);
- 
+
   h1, h2, p, a, a:visited {
     color: #fff;
   }
- 
+
   h1 {
     font-weight: 700;
     letter-spacing: 1px;
   }
- 
+
   p {
     opacity: 0.92;
   }
- 
+
   a:hover {
     color: #ffe0ec;
   }
 }
- 
+
 // ---------- Main content ----------
 section {
   h1, h2, h3, h4, h5, h6 {
     color: $heading;
   }
- 
+
   h1, h2 {
     border-bottom: 2px solid $border;
     padding-bottom: 6px;
   }
- 
+
   strong {
     color: $accent-hover;
   }
- 
+
   a {
     color: $accent;
     text-decoration: none;
     border-bottom: 1px dashed $border;
- 
+
     &:hover {
       color: $accent-hover;
       border-bottom-color: $accent-hover;
     }
   }
- 
+
   hr {
     border: 0;
     height: 2px;
     background: $border;
   }
- 
+
   blockquote {
     border-left: 4px solid $sidebar;
     background: $soft;
@@ -90,7 +90,7 @@ section {
     padding: 8px 16px;
     border-radius: 0 8px 8px 0;
   }
- 
+
   code,
   pre {
     background: $soft;
@@ -98,27 +98,27 @@ section {
     border: 1px solid $border;
     border-radius: 6px;
   }
- 
+
   table {
     th {
       background: $sidebar;
       color: #fff;
     }
- 
+
     td, th {
       border: 1px solid $border;
     }
- 
+
     tr:nth-child(even) td {
       background: $soft;
     }
   }
- 
+
   img {
     border-radius: 10px;
   }
 }
- 
+
 // ---------- Buttons ----------
 .btn,
 a.button {
@@ -128,28 +128,28 @@ a.button {
   border-radius: 20px;
   padding: 8px 18px;
   transition: background 0.2s;
- 
+
   &:hover {
     background: $accent-hover;
     color: #fff;
   }
 }
- 
+
 // ---------- Selection & scrollbar ----------
 ::selection {
   background: $sidebar;
   color: #fff;
 }
- 
+
 ::-webkit-scrollbar {
   width: 10px;
 }
- 
+
 ::-webkit-scrollbar-thumb {
   background: $sidebar;
   border-radius: 10px;
 }
- 
+
 // ---------- Mobile ----------
 @media screen and (max-width: 640px) {
   header {
